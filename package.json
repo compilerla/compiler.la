@@ -11,7 +11,7 @@
     "@11ty/eleventy-plugin-rss": "^3.0.0",
     "@shopify/prettier-plugin-liquid": "^1.11.3",
     "markdown-it": "^15.0.3",
-    "prettier": "^3.9.10"
+    "prettier": "^3.10.1"
   },
   "scripts": {
     "build": "npx @11ty/eleventy",
