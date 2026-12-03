@@ -5,6 +5,7 @@ description: "Learn more about the day-to-day functions and responsibilities of 
 author: Laney Mangan
 excerpt: "Learn more about the day-to-day functions and responsibilities of a member of our customer success team."
 date: 2026-12-03T00:00:00+0000
+learn_more_about: how our customer success team can ensure you and your customers are making the most of the products and services you offer
 ---
 
 Behind the scenes of any major technological transition, there’s the human element that helps make it happen. At Compiler, that’s our customer success team, which consists of six full-time employees who stand at the ready to help make sure everything goes to plan — and stays fully functioning after launch.
