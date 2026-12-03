@@ -15,9 +15,10 @@ Many folks may be familiar with a help line or a help desk. When it comes to mod
 
 This enables a working relationship where both the team and the end users collaborate to deliver successful outcomes. For us, that looks like reduced churn and happier customers. For our customers, in turn, that looks like empowered staff and transit customers that can easily and successfully get where they need to go.
 
-**![][image1]**
-**Alt text:** The Compiler customer success team, made up of 6 individuals, pose for a group photo at their co-working space.
-**Caption:** The Compiler customer success team at their co-working space, Los Angeles Cleantech Incubator.
+<figure>
+  <img src="/assets/blog/2026/compiler-cs-team.jpg" alt="The Compiler customer success team, made up of 6 individuals, pose for a group photo at their co-working space.">
+  <figcaption>The Compiler customer success team at their co-working space, Los Angeles Cleantech Incubator.</figcaption>
+</figure>
 
 ## Compiler’s Customer Success Team: A day in the life helping transit agencies use technology
 
@@ -29,9 +30,10 @@ Today starts on a high note. Olivia sits down with a cup of coffee to activate a
 
 She coordinates everything and updates Compiler’s customer relationship management (CRM) to indicate “live status” in our project pipelines. Once live, Olivia updates Github, which is where the developers and product team “live” — this way, everyone can provide status updates weekly so everyone’s on the same page.
 
-![][image2]
-**Alt text:** Olivia and her colleague, Laney, facilitate a working session with their agency partners. Olivia is explaining something to the group while Laney takes notes on her laptop.
-**Caption:** Olivia and her colleague, Laney, facilitate an in-person working group with agency partners.
+<figure>
+  <img src="/assets/blog/2026/olivia-laney-working-session.jpg" alt="Olivia and her colleague, Laney, facilitate a working session with their agency partners. Olivia is explaining something to the group while Laney takes notes on her laptop.">
+  <figcaption>Olivia and her colleague, Laney, facilitate an in-person working group with agency partners.</figcaption>
+</figure>
 
 ### 11 a.m.: Call with agency to discuss Cal-ITP Benefits transition
 
@@ -51,9 +53,10 @@ A big part of Olivia’s role is triaging issues that pop up throughout the week
 
 She comes up with a plan for each, whether that’s emailing the agency, bringing it up in a call internally, or holding until more information comes in.
 
-![][image3]
-**Alt text:** Olivia smiles and shakes hands with a client at a conference expo hall
-**Caption:** Olivia chats with an agency partner at the 2026 CTA conference in Monterey.
+<figure>
+  <img src="/assets/blog/2026/olivia-at-cta-2026.jpg" alt="Olivia smiles and shakes hands with a client at a conference expo hall.">
+  <figcaption>Olivia chats with an agency partner at the 2026 CTA conference in Monterey.</figcaption>
+</figure>
 
 ### End of the day: Documentation
 
