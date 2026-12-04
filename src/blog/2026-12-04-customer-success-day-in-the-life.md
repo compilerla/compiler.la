@@ -4,7 +4,7 @@ subtitle: "Learn more about the day-to-day functions and responsibilities of a m
 description: "Learn more about the day-to-day functions and responsibilities of a member of our customer success team."
 author: Laney Mangan
 excerpt: "Learn more about the day-to-day functions and responsibilities of a member of our customer success team."
-date: 2026-12-03T00:00:00+0000
+date: 2026-12-04T00:00:00+0000
 learn_more_about: how our customer success team can ensure you and your customers are making the most of the products and services you offer
 ---
 
