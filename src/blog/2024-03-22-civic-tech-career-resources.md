@@ -1,9 +1,7 @@
 ---
 title: "Civic tech career resources"
 subtitle: "Our most used resources for navigating a career in Civic Tech"
-description: "Our most used resources for navigating a career in Civic Tech"
 author: Vyki Englert and the Compiler Team
-excerpt: "Our most used resources for navigating a career in Civic Tech"
 date: 2024-03-29
 ---
 

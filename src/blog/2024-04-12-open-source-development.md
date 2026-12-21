@@ -1,9 +1,7 @@
 ---
 title: "Driving progress: The crucial role of open source in public transportation technology"
-subtitle:
-description: "Learn from the Compiler Team about the benefits of open source development"
+subtitle: "Learn from the Compiler team about the benefits of open source"
 author: Milo Green
-excerpt: "Learn from the Compiler Team about the benefits of open source"
 date: 2024-04-12T00:00:00+0200
 categories:
   - engineering

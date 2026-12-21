@@ -1,9 +1,7 @@
 ---
 title: "Reflecting on Transport Ticketing North America 2026"
 subtitle: "Learn more about the themes, ideas, and trends that Compiler principal Vyki Englert learned about while attending the 2026 Transport Ticketing North American conference."
-description: "Learn more about the themes, ideas, and trends that Compiler principal Vyki Englert learned about while attending the 2026 Transport Ticketing North American conference."
 author: Vyki Englert
-excerpt: "Learn more about the themes, ideas, and trends that Compiler principal Vyki Englert learned about while attending the 2026 Transport Ticketing North American conference."
 date: 2026-11-23T00:00:00+0000
 ---
 

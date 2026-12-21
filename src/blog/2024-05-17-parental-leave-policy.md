@@ -1,9 +1,7 @@
 ---
 title: "Creating Compiler's parental leave policy"
 subtitle: "How a small, scrappy, California-based LLC created parental leave and wage replacement policies for its remote, multi-state team."
-description: "How a small, scrappy, California-based LLC created parental leave and wage replacement policies for its remote, multi-state team."
 author: Shelby Miller
-excerpt: "How a small, scrappy, California-based LLC created parental leave and wage replacement policies for its remote, multi-state team."
 date: 2024-05-17T19:03:13+0200
 ---
 

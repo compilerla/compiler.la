@@ -1,9 +1,7 @@
 ---
 title: "Case study: Strengthening California’s digital disaster recovery"
 subtitle: "Supporting the California Department of Technology during the 2025 wildfire emergency"
-description: "Supporting the California Department of Technology during the 2025 wildfire emergency"
 author: Milo Green
-excerpt: "Supporting the California Department of Technology during the 2025 wildfire emergency"
 date: 2025-12-15T00:00:00+0000
 ---
 
