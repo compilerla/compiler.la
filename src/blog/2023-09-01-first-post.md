@@ -2,7 +2,7 @@
 title: "How to write a Compiler blog post"
 subtitle: "Learn how to write a blog post, include images, blockquotes and more."
 author: Laney Mangan
-date: 2023-09-24T19:03:13+0200
+date: 2023-09-24
 draft: true
 ---
 
@@ -28,7 +28,7 @@ layout: blog_post
 title: "How to write a Compiler blog post"
 subtitle: "Learn how to write a blog post, include images, blockquotes and more."
 author: Laney Mangan
-date:   2023-09-24 19:03:13 +0200
+date:   2023-09-24
 categories: compiler
 ---
 ```

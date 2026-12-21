@@ -2,7 +2,7 @@
 title: "How Compiler approaches static sites"
 subtitle: "Learn how the Engineering team combines older and reliable static site frameworks with new build tools and an open source approach to craft memorable and functional content-driven sites."
 author: Machiko Yasuda
-date: 2024-12-03T00:00:00+0200
+date: 2024-12-03
 categories:
   - engineering
 ---

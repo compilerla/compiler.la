@@ -2,7 +2,7 @@
 title: "How Compiler research transformed scheduling for smaller transit agencies"
 subtitle: "Learn how Compiler transformed smaller transit agency scheduling with a research-backed pilot of Remix by Via."
 author: Laney Mangan
-date: 2026-04-03T00:00:00+0000
+date: 2026-04-03
 learn_more_about: "our human-centered research practices or partner with us on a new project"
 ---
 

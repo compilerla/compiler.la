@@ -2,7 +2,7 @@
 title: "Case study: Strengthening California’s digital disaster recovery"
 subtitle: "Supporting the California Department of Technology during the 2025 wildfire emergency"
 author: Milo Green
-date: 2025-12-15T00:00:00+0000
+date: 2025-12-15
 ---
 
 In January 2025, a series of catastrophic wildfires swept across Los Angeles, devastating communities and disrupting essential public services. More than 15,000 structures were destroyed, hundreds of thousands of residents were forced to evacuate, and at least 31 lives were lost. As the state mobilized to respond, the California Department of Technology (CDT) moved quickly to ensure residents could still access vital digital services during the crisis.

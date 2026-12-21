@@ -2,7 +2,7 @@
 title: "Compiler’s 2023 holiday gift guide"
 subtitle: "Searching for that perfect gift for the public service enthusiast in your life? Compiler’s got you covered! Here is this year’s round-up of our favorite transit-related gift ideas."
 author: Compiler Staff
-date: 2023-12-15T19:03:13+0200
+date: 2023-12-15
 ---
 
 ## [1. Light Rail Snow Globe Ornament](https://shop.metro.net/collections/holiday-shop/products/light-rail-snow-globe-ornaments)

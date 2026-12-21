@@ -3,7 +3,7 @@ layout: blog_post
 title: "Beyond translation: The case for content localization in California’s digital services"
 subtitle: "Translation alone isn’t enough–discover how Compiler bridges the gap between translated and truly usable content with localization that reflects the reality of what people need."
 author: Vyki Englert
-date: 2026-05-29T00:00:00+0000
+date: 2026-05-29
 categories:
   - compiler
 learn_more_about: "our human-centered localization practices or to partner with us on a new project"
