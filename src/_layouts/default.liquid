@@ -7,6 +7,7 @@
 
     <title>{{ title }}</title>
     <meta name="og:title" name="title" content="{{ title }}">
+    <meta property="og:site_name" content="Compiler">
     <meta charset="UTF-8">
 
     <meta name="description" property="og:description" content="{{ description }}">
@@ -49,6 +50,18 @@
     >
 
     <link type="text/css" rel="stylesheet" href="/styles/base.css">
+
+    {% comment %} advertise the preferred site name to search engines: https://developers.google.com/search/docs/appearance/site-names {% endcomment %}
+    {% if page.url == '/' %}
+      <script type="application/ld+json">
+        {
+          "@context": "https://schema.org",
+          "@type": "WebSite",
+          "name": "Compiler",
+          "url": "https://compiler.la/"
+        }
+      </script>
+    {% endif %}
 
     <!-- Global site tag (gtag.js) - Google Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-2JY7J1TEN2"></script>
