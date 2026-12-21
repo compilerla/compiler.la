@@ -26,10 +26,8 @@ It begins and ends with `---`, and has the keys (like `layout`) separated from e
 ---
 layout: blog_post
 title: "How to write a Compiler blog post"
-subtitle: "Follow these instructions to learn how to write a blog post, include images, blockquotes and more."
-description: "Follow these instructions to learn how to write a blog post, include images, blockquotes and more."
+subtitle: "Learn how to write a blog post, include images, blockquotes and more."
 author: Laney Mangan
-excerpt: "Learn how to write a blog post, include images, blockquotes and more."
 date:   2023-09-24 19:03:13 +0200
 categories: compiler
 ---
@@ -37,16 +35,14 @@ categories: compiler
 
 You can copy and paste the code snippet above to the top of your post. You will have to change some of the values, and this table will show you what key/value pairs to change, and what to keep the same:
 
-| Key           | Value                                             | notes                                                                                     |
-| ------------- | ------------------------------------------------- | ----------------------------------------------------------------------------------------- |
-| `layout`      | `blog_post`                                       | required - do not change                                                                  |
-| `title`       | Appears on post page. Come up with your own.      | required                                                                                  |
-| `subtitle`    | Appears on post page. Come up with your own.      | optional                                                                                  |
-| `description` | Appears on social media, Slack link previews.     | required                                                                                  |
-| `author`      | Your Name                                         | First and last name. Can include multiple people, like "Laney Mangan and Olivia Ramacier" |
-| `excerpt`     | Appears on main blog page. Come up with your own. | required                                                                                  |
-| `date`        | 2023-09-01 19:03:13 +0200                         | if it’s in the future, it won’t be published                                              |
-| `categories`  | compiler                                          | required                                                                                  |
+| Key          | Value                                                          | notes                                                                                     |
+| ------------ | -------------------------------------------------------------- | ----------------------------------------------------------------------------------------- |
+| `layout`     | `blog_post`                                                    | required - do not change                                                                  |
+| `title`      | Appears on post page. Come up with your own.                   | required                                                                                  |
+| `subtitle`   | Appears on post page and link previews. Come up with your own. | required                                                                                  |
+| `author`     | Your Name                                                      | First and last name. Can include multiple people, like "Laney Mangan and Olivia Ramacier" |
+| `date`       | 2023-09-01                                                     |                                                                                           |
+| `categories` | compiler                                                       | required                                                                                  |
 
 <p class="pt-3">It can be difficult to write a succinct title and/or subtitle. Feel free to ask an editor for help.
 

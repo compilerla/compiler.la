@@ -9,7 +9,8 @@
     <meta name="og:title" name="title" content="{{ title }}">
     <meta charset="UTF-8">
 
-    <meta name="description" property="og:description" content="{{ description }}">
+    {% comment %} prioritize blog subtitle if present, fallback on page description and finally, site description  {% endcomment %}
+    <meta name="description" property="og:description" content="{{ subtitle | default: description }}">
 
     {% if date %}
       <meta property="article:published_time" content="{{ date | date: '%Y-%m-%d' }}">
