@@ -1,10 +1,8 @@
 ---
 title: "How to support a platform-agnostic engineering team with VS Code Dev Containers"
 subtitle: "Learn from the Compiler Engineering team, which has been using VS Code Dev Containers daily across Windows, Linux and Mac on all of their projects."
-description: "Learn from the Compiler Engineering team, which has been using VS Code Dev Containers daily across Windows, Linux and Mac on all of their projects."
 author: Machiko Yasuda
-excerpt: "Learn from the Compiler Engineering team, which has been using VS Code Dev Containers daily across Windows, Linux and Mac on all of their projects."
-date: 2024-01-24T00:00:00+0200
+date: 2024-01-24
 categories:
   - engineering
 ---

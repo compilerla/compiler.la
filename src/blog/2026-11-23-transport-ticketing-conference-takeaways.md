@@ -1,10 +1,8 @@
 ---
 title: "Reflecting on Transport Ticketing North America 2026"
 subtitle: "Learn more about the themes, ideas, and trends that Compiler principal Vyki Englert learned about while attending the 2026 Transport Ticketing North American conference."
-description: "Learn more about the themes, ideas, and trends that Compiler principal Vyki Englert learned about while attending the 2026 Transport Ticketing North American conference."
 author: Vyki Englert
-excerpt: "Learn more about the themes, ideas, and trends that Compiler principal Vyki Englert learned about while attending the 2026 Transport Ticketing North American conference."
-date: 2026-11-23T00:00:00+0000
+date: 2026-11-23
 ---
 
 Last week I had the pleasure of attending Transport Ticketing North America for the first time. I have to say as someone who attends a lot of transportation conferences every year: This is definitely my new favorite national conference in the transportation space. Here’s what I think are the big takeaways, key themes, and some things I’d like to see happen next.

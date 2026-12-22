@@ -1,9 +1,7 @@
 ---
 title: "The Compiler team's transportation round-up"
 subtitle: "Our favorite transit stories from the past year"
-description: "Our favorite transit stories from the past year"
 author: The Compiler Team
-excerpt: "The Compiler team's favorite transit stories from the past year"
 date: 2024-03-14
 ---
 

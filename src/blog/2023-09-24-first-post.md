@@ -1,10 +1,8 @@
 ---
 title: "How to write a Compiler blog post"
-subtitle: "Follow these instructions to learn how to write a blog post, include images, blockquotes and more."
-description: "Follow these instructions to learn how to write a blog post, include images, blockquotes and more."
+subtitle: "Learn how to write a blog post, include images, blockquotes and more."
 author: Laney Mangan
-excerpt: "Learn how to write a blog post, include images, blockquotes and more."
-date: 2023-09-24T19:03:13+0200
+date: 2023-09-24
 draft: true
 ---
 
@@ -12,7 +10,7 @@ draft: true
 
 ##### Let’s imagine you have a subheader paired with this section
 
-Before you start drafting your post, make sure you get your post filename and [front matter](https://jekyllrb.com/docs/front-matter/) together.
+Before you start drafting your post, make sure you get your post filename and [front matter](https://www.11ty.dev/docs/data-frontmatter/) together.
 
 ### How to save and name a post
 
@@ -20,35 +18,29 @@ Click [on this GitHub New File link](https://github.com/compilerla/compiler.la/n
 
 ### How to write front matter
 
-Now you’re ready to tackle the front matter. As the Jekyll doc states, "the front matter must be the first thing in the file and must take the form of valid YAML set between triple-dashed lines."
+Now you’re ready to tackle the front matter. The front matter must be the first thing in the file and must take the form of valid YAML set between triple-dashed lines.
 
-It begins and ends with `---`, and has the keys (like `layout`) separated from each key’s values (like `blog_post`) with a colon (`:`). Here is an example from this post:
+It begins and ends with `---`, and has the keys (like `title`) separated from each key’s values (like `My post`) with a colon (`:`). Here is an example from this post:
 
 ```
 ---
-layout: blog_post
 title: "How to write a Compiler blog post"
-subtitle: "Follow these instructions to learn how to write a blog post, include images, blockquotes and more."
-description: "Follow these instructions to learn how to write a blog post, include images, blockquotes and more."
+subtitle: "Learn how to write a blog post, include images, blockquotes and more."
 author: Laney Mangan
-excerpt: "Learn how to write a blog post, include images, blockquotes and more."
-date:   2023-09-24 19:03:13 +0200
+date:   2023-09-24
 categories: compiler
 ---
 ```
 
 You can copy and paste the code snippet above to the top of your post. You will have to change some of the values, and this table will show you what key/value pairs to change, and what to keep the same:
 
-| Key           | Value                                             | notes                                                                                     |
-| ------------- | ------------------------------------------------- | ----------------------------------------------------------------------------------------- |
-| `layout`      | `blog_post`                                       | required - do not change                                                                  |
-| `title`       | Appears on post page. Come up with your own.      | required                                                                                  |
-| `subtitle`    | Appears on post page. Come up with your own.      | optional                                                                                  |
-| `description` | Appears on social media, Slack link previews.     | required                                                                                  |
-| `author`      | Your Name                                         | First and last name. Can include multiple people, like "Laney Mangan and Olivia Ramacier" |
-| `excerpt`     | Appears on main blog page. Come up with your own. | required                                                                                  |
-| `date`        | 2023-09-01 19:03:13 +0200                         | if it’s in the future, it won’t be published                                              |
-| `categories`  | compiler                                          | required                                                                                  |
+| Key          | Value                                                          | notes                                                                                     |
+| ------------ | -------------------------------------------------------------- | ----------------------------------------------------------------------------------------- |
+| `title`      | Appears on post page. Come up with your own.                   | required                                                                                  |
+| `subtitle`   | Appears on post page and link previews. Come up with your own. | required                                                                                  |
+| `author`     | Your Name                                                      | First and last name. Can include multiple people, like "Laney Mangan and Olivia Ramacier" |
+| `date`       | 2023-09-01                                                     |                                                                                           |
+| `categories` | compiler                                                       | required                                                                                  |
 
 <p class="pt-3">It can be difficult to write a succinct title and/or subtitle. Feel free to ask an editor for help.
 

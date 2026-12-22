@@ -1,10 +1,8 @@
 ---
 title: "Compiler’s Customer Success team: A day in the life helping transit agencies use technology"
 subtitle: "Learn more about the day-to-day functions and responsibilities of a member of our customer success team."
-description: "Learn more about the day-to-day functions and responsibilities of a member of our customer success team."
 author: Laney Mangan
-excerpt: "Learn more about the day-to-day functions and responsibilities of a member of our customer success team."
-date: 2026-12-04T00:00:00+0000
+date: 2026-12-04
 learn_more_about: how our customer success team can ensure you and your customers are making the most of the products and services you offer
 ---
 
