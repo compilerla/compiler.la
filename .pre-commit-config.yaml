@@ -29,6 +29,6 @@ repos:
     hooks:
       - id: prettier
         additional_dependencies:
-          - prettier@3.10.1
-          - "@shopify/prettier-plugin-liquid@1.11.6"
+          - prettier@3.10.3
+          - "@shopify/prettier-plugin-liquid@1.11.9"
         types_or: [css, html, javascript, json, liquid, markdown, yaml]
