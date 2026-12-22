@@ -10,7 +10,7 @@ draft: true
 
 ##### Let’s imagine you have a subheader paired with this section
 
-Before you start drafting your post, make sure you get your post filename and [front matter](https://jekyllrb.com/docs/front-matter/) together.
+Before you start drafting your post, make sure you get your post filename and [front matter](https://www.11ty.dev/docs/data-frontmatter/) together.
 
 ### How to save and name a post
 
@@ -18,13 +18,12 @@ Click [on this GitHub New File link](https://github.com/compilerla/compiler.la/n
 
 ### How to write front matter
 
-Now you’re ready to tackle the front matter. As the Jekyll doc states, "the front matter must be the first thing in the file and must take the form of valid YAML set between triple-dashed lines."
+Now you’re ready to tackle the front matter. The front matter must be the first thing in the file and must take the form of valid YAML set between triple-dashed lines.
 
-It begins and ends with `---`, and has the keys (like `layout`) separated from each key’s values (like `blog_post`) with a colon (`:`). Here is an example from this post:
+It begins and ends with `---`, and has the keys (like `title`) separated from each key’s values (like `My post`) with a colon (`:`). Here is an example from this post:
 
 ```
 ---
-layout: blog_post
 title: "How to write a Compiler blog post"
 subtitle: "Learn how to write a blog post, include images, blockquotes and more."
 author: Laney Mangan
@@ -37,7 +36,6 @@ You can copy and paste the code snippet above to the top of your post. You will 
 
 | Key          | Value                                                          | notes                                                                                     |
 | ------------ | -------------------------------------------------------------- | ----------------------------------------------------------------------------------------- |
-| `layout`     | `blog_post`                                                    | required - do not change                                                                  |
 | `title`      | Appears on post page. Come up with your own.                   | required                                                                                  |
 | `subtitle`   | Appears on post page and link previews. Come up with your own. | required                                                                                  |
 | `author`     | Your Name                                                      | First and last name. Can include multiple people, like "Laney Mangan and Olivia Ramacier" |
